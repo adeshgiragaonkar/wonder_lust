@@ -43,7 +43,7 @@ WonderLust/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/wonderLust.git
+git clone https://github.com/adeshgiragaonkar/wonder_lust.git
 ```
 
 2. Navigate to the project directory:
@@ -98,7 +98,7 @@ Add screenshots of your application here to showcase its interface and features.
 
 **Adesh Giragaonkar**
 
-GitHub: https://github.com/your-username
+GitHub: https://github.com/adeshgiragaonkar
 
 ---
 
